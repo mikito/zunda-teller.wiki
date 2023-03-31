@@ -5,3 +5,5 @@
 - [[WEB版VOICEVOX APIとの連携方法]]
 - [[ローカルネットワークのVOICEVOXとの連携方法]]
 
+
+モバイル端末の場合はWEB版VOICEVOX APIとの連携、Unity Editorやデスクトップ版はローカルネットワークのVOICEVOXとの連携が簡単です。
