@@ -1,13 +1,13 @@
-WEB版VOICEVOX APIはsu-shiki.comが提供しているVOICEVOXの音声合成機能を利用できるサーバーです。
-こちらのAPIは無償ですが、API Keyの発行であり、1日の利用上限があります。
+WEB版VOICEVOX APIはsu-shiki.comが提供している、VOICEVOXの音声合成機能を利用できるサーバーです。
 
-[WEB版VOICEVOX API（高速）](https://voicevox.su-shiki.com/su-shikiapis/)
+こちらのAPIは無償ですが、API Keyの発行が必要かつ、1日の利用上限があります。
 
-## WEB版VOICEVOX API Keyの発行
 
-API Keyを発行する場合は、[上記ページ](https://voicevox.su-shiki.com/su-shikiapis/)の「利用規約」、「利用に際して」を確認の上、以下のAPI取得フォームから発行してください。この時に「VOICEVOX用のapiKeyを取得する」にチェックを入れてください。
+## API Keyの発行
 
-[apiKey取得フォーム](https://su-shiki.com/api/#)](https://su-shiki.com/api/)
+[WEB版VOICEVOX API（高速）](https://voicevox.su-shiki.com/su-shikiapis/)の「利用規約」、「利用に際して」を確認の上、この[apiKey取得フォーム](https://su-shiki.com/api/)から発行してください。
+
+この時に「VOICEVOX用のapiKeyを取得する」にチェックを入れてください。
 
 ## 注意点
 
